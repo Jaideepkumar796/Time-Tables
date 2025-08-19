@@ -1,0 +1,53 @@
+/* Body background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #ccc; /* page background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Table wrapper */
+.table-wrapper {
+  width: 95%;
+  max-width: 1000px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #fff;
+  background: linear-gradient(135deg, #4e54c8, #8f94fb); /* purple-blue gradient */
+}
+
+thead {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+thead th {
+  padding: 15px;
+  text-align: left;
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+tbody td {
+  padding: 15px;
+  text-align: left;
+  font-size: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Hover effect */
+tbody tr:hover {
+  background: #3a41c9
+}
+
+

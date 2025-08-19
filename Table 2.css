@@ -1,0 +1,78 @@
+/* Body styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Table wrapper */
+.table-wrapper {
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 1000px;
+  text-align: center;
+}
+
+.table-wrapper h2 {
+  margin-bottom: 20px;
+  font-weight: bolder;
+  color: #333;
+  font-style: oblique;
+  font-size: xx-large;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #27ae60;
+}
+
+thead th {
+  text-align: left;
+  padding: 14px;
+  font-size: 14px;
+  color: #333;
+}
+
+tbody td {
+  padding: 12px;
+  font-size: 14px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+
+/* Status badges */
+.status {
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.status.progress {
+  background: #27ae60; /* green */
+}
+
+.status.open {
+  background: #f1c40f; /* yellow */
+  color: #333;
+}
+
+.status.hold {
+  background: #e74c3c; /* red */
+}
